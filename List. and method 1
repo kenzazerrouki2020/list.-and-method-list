@@ -1,0 +1,60 @@
+#********************
+#*****list***********
+#********************
+#[1] list items are enclosed in square brackets
+#[2] list are ordered, to use index to access item
+#[3] list are multable=> add,delet,edit
+#[4] list items is not unique
+#[5] list can have different data types
+#******************************
+my_list = ['one', 'two','three',3,34.54,True]
+print(my_list[2])# 'three'
+print(my_list[-1]) # True
+print(my_list[1:4])# ''two', 'three', 3,34.54, 
+print(my_list[:3])# 'one','two','three',3
+print(my_list[1:])#'two', 'three', 3, 34.54, True
+
+print(my_list[::1])# ['one','two','three',3,34.54,True]
+print(my_list[::2])#['one','three',34.54]
+
+my_list[2]=3
+print(my_list)
+my_list[-1]= False
+print(my_list)
+
+
+#******* method list ********
+# append()
+
+my_list1 = ['kenza','menad','ameziane']
+my_list1.append('yacine')
+my_list1.append(2020)
+my_list1.append(my_list)
+print(my_list1)
+print(my_list1[4])
+print(my_list1[-1])
+print(my_list1[2][2])
+
+#extend()
+a = [1,2,3,4]
+b = ['a','b','c','d']
+a.extend(b)
+print(a)
+
+#remove()
+
+a = ['kenza','menad','kenza']
+a.remove('kenza')
+print(a)
+
+#sort()
+a =[1,5,3,2,4]
+a.sort()
+a.sort(reverse=True)
+print(a)
+
+# reverse()
+s = [2,4,3,6,1,44,'kenza']
+s.reverse()
+print(s)
+

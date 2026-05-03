@@ -1,0 +1,37 @@
+#*****************
+#***** Methods list*****
+#*********************
+# clear()
+a = [1,2,3,4]
+a.clear()
+print(a)
+
+#copy()
+b = [1,2,3,4]
+c=b.copy()
+print(b)
+print(c)
+
+b.append(5)
+print(b)
+
+#count()
+d = [1,2,1,4,5,1,7]
+print(d.count(1))
+
+#index()
+
+e = [1,2,3,4,5,6]
+print(e.index(3))
+
+#insert()
+f =[1,2,3,4,5,6,'a','b']
+f.insert(0,'c')
+print(f)
+f.insert(-1,'d')
+print(f)
+
+#pop
+g = [1,2,3,4,5,6]
+g.pop(1)
+print(g)
